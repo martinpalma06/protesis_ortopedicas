@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Prótesis ortopédicas de brazos y piernas con atención a domicilio desde Curicó hasta Chillán. Evaluación gratuita.">
+  <meta name="theme-color" content="#102b3a">
+  <title>Prótesis Ortopédicas a Domicilio | Nelson Palomino</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#inicio" aria-label="Prótesis ortopédicas a domicilio, inicio">
+        <span class="brand-mark" aria-hidden="true">+</span>
+        <span><strong>PRÓTESIS ORTOPÉDICAS</strong><small>Atención personalizada a domicilio</small></span>
+      </a>
+      <a class="nav-gallery" href="#protesis">Prótesis</a>
+      <a class="nav-contact" href="tel:+569932550234">Llamar <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero hero-redesign" id="inicio">
+      <div class="container hero-main">
+        <div class="hero-copy">
+          <p class="eyebrow"><span></span> ATENCIÓN PERSONALIZADA A DOMICILIO</p>
+          <h1>Prótesis<br>ortopédicas <em>a domicilio</em></h1>
+          <p class="hero-lead">Movilidad, independencia y calidad de vida.</p>
+          <div class="hero-points">
+            <span><b aria-hidden="true">⌂</b> Atención a domicilio</span>
+            <span><b aria-hidden="true">✓</b> Evaluación gratuita</span>
+          </div>
+          <div class="coverage-highlight"><strong>DE CURICÓ A CHILLÁN</strong><span>Atención en ciudades, localidades y sectores intermedios de toda la zona.</span></div>
+          <a class="button button-primary hero-call" href="tel:+569932550234">Llamar · +56 9 9325 50234 <span>↗</span></a>
+        </div>
+        <div class="hero-photo-wrap">
+          <img class="hero-photo" src="{{ url_for('static', filename='img/banner-persona-protesis.jpg') }}" alt="Persona caminando con una prótesis de pierna de encaje beige y estructura metálica">
+          <div class="photo-caption"><span>+40</span><span>años de experiencia<br>en kinesiología y prótesis</span></div>
+        </div>
+      </div>
+      <div class="hero-bottom container">
+        <span>COBERTURA REGIONAL A DOMICILIO</span>
+        <strong>Curicó · Talca · Chillán</strong>
+        <span class="line"></span>
+        <span>EVALUACIÓN GRATUITA</span>
+      </div>
+    </section>
+
+
+
+
+    <section class="coverage-section" id="cobertura">
+      <div class="container">
+        <p class="eyebrow">AMPLIA ZONA DE ATENCIÓN</p>
+        <h2>Llegamos hasta donde nos necesites.</h2>
+        <p class="coverage-description">Atención a domicilio desde Curicó hasta Chillán, incluyendo ciudades, localidades y sectores intermedios de las provincias de:</p>
+        <div class="province-list">
+          <span>Curicó</span><span>Talca</span><span>Linares</span><span>Cauquenes</span>
+          <span>Diguillín</span><span>Itata</span><span>Punilla</span>
+        </div>
+        <p class="coverage-footnote">Consulta la disponibilidad para coordinar la visita en tu localidad.</p>
+      </div>
+    </section>
+
+    <section class="section gallery-section" id="protesis">
+      <div class="container">
+        <div class="section-heading gallery-heading">
+          <p class="eyebrow">TIPOS DE PRÓTESIS</p>
+          <h2>Conoce algunos ejemplos.</h2>
+          <p class="gallery-intro">Imágenes de referencia de prótesis de brazos y piernas.</p>
+        </div>
+        <div class="gallery-grid">
+          <figure class="gallery-card gallery-card-wide">
+            <img src="{{ url_for('static', filename='img/referencia-extremidades-1.jpeg') }}" alt="Ilustración de ejemplos de prótesis de brazos y piernas" loading="lazy">
+            <figcaption><strong>Prótesis de brazos y piernas</strong><span>Ejemplos de prótesis</span></figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <img src="{{ url_for('static', filename='img/protesis-brazo-1.jpeg') }}" alt="Ejemplo de prótesis de brazo" loading="lazy">
+            <figcaption><strong>Prótesis de brazo</strong><span>Extremidad superior</span></figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <img src="{{ url_for('static', filename='img/protesis-pierna-1.jpeg') }}" alt="Ejemplo de prótesis de pierna" loading="lazy">
+            <figcaption><strong>Prótesis de pierna</strong><span>Extremidad inferior</span></figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <img src="{{ url_for('static', filename='img/protesis-pierna-2.jpeg') }}" alt="Ejemplos de prótesis de pierna con diferentes diseños" loading="lazy">
+            <figcaption><strong>Distintos modelos</strong><span>Modelos de prótesis de pierna</span></figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <img src="{{ url_for('static', filename='img/protesis-brazo-2.jpeg') }}" alt="Ejemplo de prótesis de brazo con sistema de soporte" loading="lazy">
+            <figcaption><strong>Prótesis de brazo</strong><span>Ejemplo de dispositivo protésico</span></figcaption>
+          </figure>
+          <figure class="gallery-card gallery-card-wide">
+            <img src="{{ url_for('static', filename='img/referencia-extremidades-2.jpeg') }}" alt="Ilustración de prótesis de extremidades superiores e inferiores" loading="lazy">
+            <figcaption><strong>Opciones de prótesis</strong><span>Ejemplos de prótesis</span></figcaption>
+          </figure>
+        </div>
+        <p class="gallery-note">Las imágenes son ilustrativas y muestran ejemplos de prótesis. La alternativa adecuada se determina según la evaluación de cada paciente.</p>
+      </div>
+    </section>
+
+    <section class="section about-section">
+      <div class="container about-grid">
+        <div class="about-label">
+          <p class="eyebrow">EXPERIENCIA Y COMPROMISO</p>
+          <span class="experience-number">40<span>+</span></span>
+          <p class="experience-caption">años de experiencia</p>
+        </div>
+        <div class="about-copy">
+          <h2>Experiencia al servicio de tu calidad de vida.</h2>
+          <p>Las prótesis de brazos y piernas son dispositivos artificiales que reemplazan extremidades faltantes, ya sea por amputaciones o malformaciones congénitas. Pueden contribuir a mejorar la movilidad, la independencia y la calidad de vida de las personas.</p>
+          <p>Con más de cuarenta años de experiencia y conocimientos de kinesiología y prótesis, el objetivo es contribuir a la movilidad y autonomía de cada paciente en sus actividades diarias.</p>
+          <div class="signature">
+            <span class="signature-line"></span>
+            <strong>Nelson Fernando Palomino Silva</strong>
+            <small>Kinesiólogo y protesista</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contacto">
+      <div class="container contact-grid">
+        <div>
+          <p class="eyebrow eyebrow-light">HABLEMOS</p>
+          <h2>Conversemos sobre tu movilidad.<br><em>La evaluación es gratuita.</em></h2>
+          <p class="contact-intro">Comunícate para consultar por atención a domicilio y coordinar una evaluación.</p>
+          <a class="button button-light" href="tel:+569932550234">Llamar ahora <span>↗</span></a>
+        </div>
+        <div class="contact-details">
+          <div class="contact-person">
+            <span class="detail-label">PROFESIONAL A CARGO</span>
+            <strong>Nelson Fernando Palomino Silva</strong>
+            <span>Kinesiólogo y Protesista · Más de 40 años de experiencia</span>
+          </div>
+          <div class="detail">
+            <span class="detail-label">TELÉFONO</span>
+            <a href="tel:+569932550234">+56 9 9325 50234</a>
+          </div>
+          <div class="detail">
+            <span class="detail-label">DIRECCIÓN</span>
+            <p>26 Sur N.º 636, Villa Pucará, Talca, Chile</p>
+          </div>
+          <div class="detail">
+            <span class="detail-label">ZONA DE ATENCIÓN</span>
+            <p>Desde Curicó hasta Chillán</p>
+          </div>
+          <p class="home-only"><span aria-hidden="true">⌂</span> Atención solamente a domicilio</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <a class="brand brand-footer" href="#inicio"><span class="brand-mark">+</span><span>PRÓTESIS <strong>ORTOPÉDICAS</strong></span></a>
+      <p>© <span id="year"></span> Nelson Fernando Palomino Silva. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+  <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>

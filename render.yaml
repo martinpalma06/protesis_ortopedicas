@@ -1,0 +1,6 @@
+services:
+  - type: web
+    runtime: static
+    name: protesis-ortopedicas-palomino
+    buildCommand: python export_static.py
+    staticPublishPath: ./dist
