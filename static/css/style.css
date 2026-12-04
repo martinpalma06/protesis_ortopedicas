@@ -398,7 +398,7 @@ body { overflow-x: hidden; }
 /* Barra superior integrada al fondo de la página: elimina la franja blanca */
 .site-header {
   background: linear-gradient(110deg, #0a2943 0%, #123e5a 62%, #087d83 100%);
-  border-bottom: 3px solid #12b9ad;
+  border-bottom: 0;
 }
 .site-header .brand { color: #ffffff; }
 .site-header .brand small { color: #c5e0df; }
@@ -407,3 +407,14 @@ body { overflow-x: hidden; }
 .site-header .nav-gallery:hover,
 .site-header .nav-contact:hover { color: #ffb44e; }
 .site-header .nav-contact span { color: #70e3c7; }
+
+/* Ajuste final: navegación integrada sin línea inferior */
+.site-header { border-bottom: 0 !important; box-shadow: none !important; }
+
+.coverage-map-label {
+  background: rgba(8, 48, 65, .86); color: #fff; border: 1px solid rgba(255,255,255,.85);
+  border-radius: 999px; padding: 3px 8px; text-align: center; font: 700 10px/14px "DM Sans", sans-serif;
+  letter-spacing: .08em; box-shadow: 0 2px 8px rgba(0,0,0,.18); white-space: nowrap;
+}
+.coverage-map-label-east { background: rgba(39, 104, 73, .9); }
+.coverage-footnote { padding: 14px 17px; border-left: 4px solid #12b9ad; background: #eaf6f4; border-radius: 0 9px 9px 0; }
