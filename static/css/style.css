@@ -393,3 +393,17 @@ body { overflow-x: hidden; }
   .map-heading h3 { font-size: 22px; }
   #coverage-map { height: 360px; }
 }
+
+
+/* Barra superior integrada al fondo de la página: elimina la franja blanca */
+.site-header {
+  background: linear-gradient(110deg, #0a2943 0%, #123e5a 62%, #087d83 100%);
+  border-bottom: 3px solid #12b9ad;
+}
+.site-header .brand { color: #ffffff; }
+.site-header .brand small { color: #c5e0df; }
+.site-header .nav-gallery,
+.site-header .nav-contact { color: #f1fbfa; }
+.site-header .nav-gallery:hover,
+.site-header .nav-contact:hover { color: #ffb44e; }
+.site-header .nav-contact span { color: #70e3c7; }
