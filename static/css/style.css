@@ -442,3 +442,68 @@ body { overflow-x: hidden; }
   .gallery-heading h2 { font-size: clamp(40px, 10vw, 56px); }
   .site-footer { padding: 16px 0; }
 }
+
+/* Legibilidad: aumentar textos secundarios, etiquetas y descripciones */
+.eyebrow,
+.hero-redesign .eyebrow,
+.detail-label { font-size: 13px; }
+.hero-points span { font-size: 16px; }
+.coverage-line,
+.coverage-highlight span,
+.gallery-intro,
+.service-card p,
+.about-copy p,
+.contact-intro,
+.home-only,
+.locality-card > p,
+.locality-heading p,
+.map-legend,
+.map-note,
+.gallery-note,
+.experience-caption,
+.signature small,
+.gallery-card figcaption span,
+.site-footer p { font-size: 16px; line-height: 1.65; }
+.free-note,
+.visual-tag,
+.photo-caption,
+.hero-bottom,
+.brand small,
+.nav-gallery,
+.nav-contact,
+.text-link { font-size: 14px; }
+.signature strong,
+.gallery-card figcaption strong { font-size: 16px; }
+.detail a,
+.detail p { font-size: 18px; line-height: 1.5; }
+
+@media (max-width: 760px) {
+  .hero-points span { font-size: 15px; }
+  .coverage-line,
+  .coverage-highlight span,
+  .gallery-intro,
+  .service-card p,
+  .about-copy p,
+  .contact-intro,
+  .home-only,
+  .locality-card > p,
+  .locality-heading p,
+  .map-legend,
+  .map-note,
+  .gallery-note,
+  .experience-caption,
+  .signature small,
+  .gallery-card figcaption span,
+  .site-footer p { font-size: 15px; }
+  .eyebrow,
+  .hero-redesign .eyebrow,
+  .detail-label { font-size: 12px; }
+  .free-note,
+  .visual-tag,
+  .photo-caption,
+  .hero-bottom,
+  .brand small,
+  .nav-gallery,
+  .nav-contact,
+  .text-link { font-size: 13px; }
+}
