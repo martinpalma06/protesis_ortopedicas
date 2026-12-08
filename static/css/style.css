@@ -418,3 +418,27 @@ body { overflow-x: hidden; }
 }
 .coverage-map-label-east { background: rgba(39, 104, 73, .9); }
 .coverage-footnote { padding: 14px 17px; border-left: 4px solid #12b9ad; background: #eaf6f4; border-radius: 0 9px 9px 0; }
+
+/* Ajustes finales solicitados: portada continua y títulos destacados */
+.site-header { display: none !important; }
+.hero-redesign { padding-top: 0; }
+.hero-redesign .hero-copy { padding-top: 42px; }
+.hero-redesign .eyebrow { display: none; }
+.hero-points span { flex: 1 1 190px; }
+.coverage-highlight { display: grid; justify-items: start; gap: 9px; margin: 0 0 24px; }
+.coverage-highlight strong { display: inline-block; padding: 2px 10px 5px; border-radius: 5px; color: #fff; background: linear-gradient(90deg, var(--orange), #ffb44e); font-family: Manrope, sans-serif; font-size: clamp(23px, 3vw, 34px); line-height: 1.18; letter-spacing: -.035em; }
+.coverage-highlight span { color: #e1f5f3; font-size: clamp(15px, 1.5vw, 18px); font-weight: 600; line-height: 1.4; }
+.gallery-heading h2 { font-size: clamp(42px, 5.4vw, 67px); line-height: 1.02; letter-spacing: -.055em; color: var(--navy); }
+.gallery-heading h2 em { display: inline-block; padding: 0 10px 4px; border-radius: 5px; background: linear-gradient(90deg, var(--orange), #ffb44e); color: #fff; font-style: normal; }
+.contact-section { border-top: 0; }
+.contact-section h2 em { display: inline-block; padding: 0 10px 5px; border-radius: 5px; background: linear-gradient(90deg, var(--orange), #ffb44e); color: #fff; font-style: normal; }
+.site-footer { padding: 18px 0; background: linear-gradient(115deg, #0b2a45, #075c68); border-top: 0; color: #d6e9e8; }
+.footer-wrap { justify-content: center; }
+.site-footer p { text-align: center; font-size: 11px; }
+@media (max-width: 760px) {
+  .hero-redesign { padding-top: 0; }
+  .hero-redesign .hero-copy { padding-top: 30px; }
+  .coverage-highlight strong { font-size: clamp(25px, 7vw, 34px); }
+  .gallery-heading h2 { font-size: clamp(40px, 10vw, 56px); }
+  .site-footer { padding: 16px 0; }
+}
